@@ -1,0 +1,92 @@
+name: RiQi
+options:
+  bundleIdPrefix: app.riqi
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: zh-Hans
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+
+packages:
+  RiQiDesign:
+    path: Packages/RiQiDesign
+  RiQiCore:
+    path: Packages/RiQiCore
+
+targets:
+  RiQi:
+    type: application
+    platform: iOS
+    sources:
+      - path: RiQi
+    dependencies:
+      - package: RiQiDesign
+      - package: RiQiCore
+      - target: RiQiWidgets
+    info:
+      path: RiQi/Info.plist
+      properties:
+        CFBundleDisplayName: 日砌
+        CFBundleDevelopmentRegion: zh-Hans
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        NSSupportsLiveActivities: true
+        UIAppFonts:
+          - NotoSerifSC.ttf
+        UIBackgroundModes:
+          - audio
+        NSFaceIDUsageDescription: 用于解锁日砌，保护你的习惯记录与日记。
+        NSHealthShareUsageDescription: 用于读取步数、正念、训练、睡眠与饮水数据，自动完成对应习惯。
+        NSLocationWhenInUseUsageDescription: 用于在你到达设定地点并停留一段时间后自动记录习惯。
+        NSLocationAlwaysAndWhenInUseUsageDescription: 用于在后台感知你到达设定地点并停留后自动记录习惯。
+        NSPhotoLibraryAddUsageDescription: 用于将生成的日砌分享海报保存至你的相册。
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.riqi.tessera
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+
+  RiQiWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: RiQiWidgets
+    dependencies:
+      - package: RiQiDesign
+      - package: RiQiCore
+      - sdk: WidgetKit.framework
+      - sdk: SwiftUI.framework
+    info:
+      path: RiQiWidgets/Info.plist
+      properties:
+        CFBundleDisplayName: 日砌
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.riqi.tessera.widgets
+
+schemes:
+  RiQi:
+    build:
+      targets:
+        RiQi: all
+    run:
+      config: Debug

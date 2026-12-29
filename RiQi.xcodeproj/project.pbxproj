@@ -1,0 +1,761 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01BC6409C89A317D87EEC5EC /* ComposeSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A0754333F3094750AF42BF1 /* ComposeSheet.swift */; };
+		146A55BA520C601A49E0CDA7 /* SnapshotHarness.swift in Sources */ = {isa = PBXBuildFile; fileRef = B085A7542875D4B5FB8D0F55 /* SnapshotHarness.swift */; };
+		1D1D1A9376EE5DA03E241F64 /* AmbientSoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6205D384228D14F48E4252 /* AmbientSoundEngine.swift */; };
+		2C0679F07B8DF0AD286C93C7 /* PosterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 556727C91F04AE8AB4216CA3 /* PosterSheet.swift */; };
+		30F0BA2C3F0C009852E834C5 /* RiQiApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C4E50A5FAFCAAB507EBF558 /* RiQiApp.swift */; };
+		3C08A27D618303EB2B11F6FD /* RiQiWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D008C1C62A4D7489B2F4A8BE /* RiQiWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		497ADDB80393B7C3D2642039 /* RiQiCore in Frameworks */ = {isa = PBXBuildFile; productRef = FE86095615C0810E7297E9F0 /* RiQiCore */; };
+		5AB6EA1B728F5570265FCFF4 /* GlassControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BBE658F9FCD80EECCB002FC /* GlassControls.swift */; };
+		5B28577A229AAA8F2ECAF682 /* NotoSerifSC.ttf in Resources */ = {isa = PBXBuildFile; fileRef = D921FE89EB39EA6B6D57D148 /* NotoSerifSC.ttf */; };
+		5F280BF348EFFF5585C8F729 /* WallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CFFC409E55DAC575CDB2012 /* WallView.swift */; };
+		6445FD790FD64C81F7E7D942 /* RiQiDesign in Frameworks */ = {isa = PBXBuildFile; productRef = 4F1DD434ECF12580C3D04342 /* RiQiDesign */; };
+		7543FE67C07907E1D2C2D329 /* SettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF83BB20F0000E71D8AFCA89 /* SettingsSheet.swift */; };
+		76D3FD93DEF0B941DCE045F8 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67C5FBF76E44B22D9EF1BB20 /* NotificationManager.swift */; };
+		7C8166A540E770256B506655 /* StratumBand.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD77B819B25FADC945F7B11 /* StratumBand.swift */; };
+		8082865256267E7E7EB7427B /* RiQiCore in Frameworks */ = {isa = PBXBuildFile; productRef = F0A04E46F5F19EAD0F80D2BD /* RiQiCore */; };
+		81A2048EE8899A06696D7D79 /* RiQiDesign in Frameworks */ = {isa = PBXBuildFile; productRef = C8DF03DA532FEB6C8208D4D0 /* RiQiDesign */; };
+		8AB37AC10C74FE007DCB1BF5 /* FocusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2634ADB45EEC866CAAF3F8C2 /* FocusView.swift */; };
+		930504B3656AC002130A11F1 /* RiQiWidgets.swift in Sources */ = {isa = PBXBuildFile; fileRef = F06A0479D2E44A49D7C24B6C /* RiQiWidgets.swift */; };
+		9840F81137735BB04B3502DF /* LocationAutomationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6504DBA0597FF66616C04720 /* LocationAutomationManager.swift */; };
+		9B2963166686B093BCD1B80F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E8CEFEDC07EE4030A477EA05 /* Assets.xcassets */; };
+		A4D4C7C9A8A0ADF065BBD2D1 /* HabitSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE3F2C6A20B4005892B6CC52 /* HabitSnapshot.swift */; };
+		C5B480A35D619C9940671D48 /* HabitStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCB5D430C059FB65D147EF2 /* HabitStore.swift */; };
+		C81F16493F8F48221CE4611F /* LiveActivityController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9FC3F9D2B4BE4D8A287955B /* LiveActivityController.swift */; };
+		CDD9B9707E30E4E3EF45B73B /* SymbolCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = D28FFE42D82AD315D79B662C /* SymbolCatalog.swift */; };
+		D1C51773A5DC677B93D8CCAA /* HealthSyncManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB85C6F23BD48BCDFD5E5ACE /* HealthSyncManager.swift */; };
+		D2364C2B70DB7FC65073C8C8 /* HabitFolioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2BA1ACBC0156D2CB020D86C /* HabitFolioView.swift */; };
+		D4105F00097BB0028B1AC4FF /* ReorderHabitsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD3B50F597FF6262F63B43F9 /* ReorderHabitsSheet.swift */; };
+		DD68CE56DFE0B27FEBB268EC /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D89C7381DBF76D36A8900053 /* SwiftUI.framework */; };
+		DDA9D8DE8085F056D1225CA5 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 460E44BAD5A273F11D37A5DD /* WidgetKit.framework */; };
+		DF47A455EF272DF40AA1280F /* JournalSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5F7946889E3D16C8D9ECF0B /* JournalSheet.swift */; };
+		E0DBBC7C0539A74D23BF6E23 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7B59274269EC713418B0605 /* TodayView.swift */; };
+		E2C5229F7603E6C712EF5A00 /* Scroller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B2A873759544584FCBAF7B3 /* Scroller.swift */; };
+		E8A15F8F51BAD652F012E8E2 /* BiometricLockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E5333682FBE7B6829162C2D /* BiometricLockView.swift */; };
+		E9CFB9AEC6AE515008D8474A /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 424914E8DBA39990A98272B9 /* RootView.swift */; };
+		EBD08FB8BE195F16DCE264BE /* RiQiIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9D085F6CA0B7FD27A0DBD22 /* RiQiIntents.swift */; };
+		F7D303D45A0EC912D4F83A88 /* Fmt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975B3D809BBAE15D89608EA2 /* Fmt.swift */; };
+		FC43A0982706D2EFF2552D0E /* PoetryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03ECF7F20448225F952CF62A /* PoetryService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		01FFE725C7A8A0AB08A33735 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 385EB30BC6F9CAED240731A8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D7CF804CF91B9D8EA3EC9C6B;
+			remoteInfo = RiQiWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		051E11A6BE11A1B6A9967D12 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				3C08A27D618303EB2B11F6FD /* RiQiWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		03ECF7F20448225F952CF62A /* PoetryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoetryService.swift; sourceTree = "<group>"; };
+		1A0754333F3094750AF42BF1 /* ComposeSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComposeSheet.swift; sourceTree = "<group>"; };
+		2634ADB45EEC866CAAF3F8C2 /* FocusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusView.swift; sourceTree = "<group>"; };
+		3E5333682FBE7B6829162C2D /* BiometricLockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BiometricLockView.swift; sourceTree = "<group>"; };
+		424914E8DBA39990A98272B9 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		460E44BAD5A273F11D37A5DD /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		4B2A873759544584FCBAF7B3 /* Scroller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Scroller.swift; sourceTree = "<group>"; };
+		556727C91F04AE8AB4216CA3 /* PosterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PosterSheet.swift; sourceTree = "<group>"; };
+		56954856A174694A3DD0BA21 /* RiQiDesign */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RiQiDesign; path = Packages/RiQiDesign; sourceTree = SOURCE_ROOT; };
+		5BBE658F9FCD80EECCB002FC /* GlassControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassControls.swift; sourceTree = "<group>"; };
+		6504DBA0597FF66616C04720 /* LocationAutomationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationAutomationManager.swift; sourceTree = "<group>"; };
+		67C5FBF76E44B22D9EF1BB20 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		6BCB5D430C059FB65D147EF2 /* HabitStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitStore.swift; sourceTree = "<group>"; };
+		7DB03E2F5CEACBF2ED64CF01 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		975B3D809BBAE15D89608EA2 /* Fmt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Fmt.swift; sourceTree = "<group>"; };
+		99D2EB79390F497C4A2EA935 /* RiQiCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RiQiCore; path = Packages/RiQiCore; sourceTree = SOURCE_ROOT; };
+		9C4E50A5FAFCAAB507EBF558 /* RiQiApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiQiApp.swift; sourceTree = "<group>"; };
+		9CFFC409E55DAC575CDB2012 /* WallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WallView.swift; sourceTree = "<group>"; };
+		A5F7946889E3D16C8D9ECF0B /* JournalSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalSheet.swift; sourceTree = "<group>"; };
+		AEACC1DE98D6A5204E2789D2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B085A7542875D4B5FB8D0F55 /* SnapshotHarness.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotHarness.swift; sourceTree = "<group>"; };
+		B2BA1ACBC0156D2CB020D86C /* HabitFolioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitFolioView.swift; sourceTree = "<group>"; };
+		B7B59274269EC713418B0605 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		B9D085F6CA0B7FD27A0DBD22 /* RiQiIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiQiIntents.swift; sourceTree = "<group>"; };
+		CD3B50F597FF6262F63B43F9 /* ReorderHabitsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReorderHabitsSheet.swift; sourceTree = "<group>"; };
+		D008C1C62A4D7489B2F4A8BE /* RiQiWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RiQiWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		D28FFE42D82AD315D79B662C /* SymbolCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SymbolCatalog.swift; sourceTree = "<group>"; };
+		D89C7381DBF76D36A8900053 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		D8EE6CBDF73D5363266E56F2 /* RiQi.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RiQi.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D921FE89EB39EA6B6D57D148 /* NotoSerifSC.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = NotoSerifSC.ttf; sourceTree = "<group>"; };
+		DE3F2C6A20B4005892B6CC52 /* HabitSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitSnapshot.swift; sourceTree = "<group>"; };
+		DF83BB20F0000E71D8AFCA89 /* SettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsSheet.swift; sourceTree = "<group>"; };
+		E8CEFEDC07EE4030A477EA05 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F06A0479D2E44A49D7C24B6C /* RiQiWidgets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiQiWidgets.swift; sourceTree = "<group>"; };
+		F9FC3F9D2B4BE4D8A287955B /* LiveActivityController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityController.swift; sourceTree = "<group>"; };
+		FA6205D384228D14F48E4252 /* AmbientSoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientSoundEngine.swift; sourceTree = "<group>"; };
+		FB85C6F23BD48BCDFD5E5ACE /* HealthSyncManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthSyncManager.swift; sourceTree = "<group>"; };
+		FDD77B819B25FADC945F7B11 /* StratumBand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StratumBand.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1D8B9F3E6218B1F4AD32751F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2048EE8899A06696D7D79 /* RiQiDesign in Frameworks */,
+				8082865256267E7E7EB7427B /* RiQiCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B488FF07F998EC5AE35DBCB1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6445FD790FD64C81F7E7D942 /* RiQiDesign in Frameworks */,
+				497ADDB80393B7C3D2642039 /* RiQiCore in Frameworks */,
+				DDA9D8DE8085F056D1225CA5 /* WidgetKit.framework in Frameworks */,
+				DD68CE56DFE0B27FEBB268EC /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		013C1A6BF72E5CB5A01A7BA1 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FA6205D384228D14F48E4252 /* AmbientSoundEngine.swift */,
+				FB85C6F23BD48BCDFD5E5ACE /* HealthSyncManager.swift */,
+				F9FC3F9D2B4BE4D8A287955B /* LiveActivityController.swift */,
+				6504DBA0597FF66616C04720 /* LocationAutomationManager.swift */,
+				67C5FBF76E44B22D9EF1BB20 /* NotificationManager.swift */,
+				03ECF7F20448225F952CF62A /* PoetryService.swift */,
+				B9D085F6CA0B7FD27A0DBD22 /* RiQiIntents.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		0CAEA5115F6E935F4B6AC381 /* Compose */ = {
+			isa = PBXGroup;
+			children = (
+				1A0754333F3094750AF42BF1 /* ComposeSheet.swift */,
+			);
+			path = Compose;
+			sourceTree = "<group>";
+		};
+		102CD8A88791247971A3DF52 /* RiQiWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				AEACC1DE98D6A5204E2789D2 /* Info.plist */,
+				F06A0479D2E44A49D7C24B6C /* RiQiWidgets.swift */,
+			);
+			path = RiQiWidgets;
+			sourceTree = "<group>";
+		};
+		1CC80CF12116E7B056F9CADC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D8EE6CBDF73D5363266E56F2 /* RiQi.app */,
+				D008C1C62A4D7489B2F4A8BE /* RiQiWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1E7408A0E4DE3AC56D4250CC /* RiQi */ = {
+			isa = PBXGroup;
+			children = (
+				7DB03E2F5CEACBF2ED64CF01 /* Info.plist */,
+				A629AFA3AF5264FFF6E1ACD1 /* App */,
+				6A4C4DB40893193F0840F132 /* Debug */,
+				741941D9A0A36ABD05A2C3C7 /* Features */,
+				EAAACFBD8BD81CA8E9E6A635 /* Model */,
+				98754F3AED9207AC7305D14E /* Resources */,
+				013C1A6BF72E5CB5A01A7BA1 /* Services */,
+				27047C69760E8676EC5B9D07 /* Shared */,
+			);
+			path = RiQi;
+			sourceTree = "<group>";
+		};
+		27047C69760E8676EC5B9D07 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				975B3D809BBAE15D89608EA2 /* Fmt.swift */,
+				5BBE658F9FCD80EECCB002FC /* GlassControls.swift */,
+				4B2A873759544584FCBAF7B3 /* Scroller.swift */,
+				D28FFE42D82AD315D79B662C /* SymbolCatalog.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		57A2DD5B31F75092BBCB103B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3E5333682FBE7B6829162C2D /* BiometricLockView.swift */,
+				DF83BB20F0000E71D8AFCA89 /* SettingsSheet.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		616D72DE2F186EF11D1C448E /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				99D2EB79390F497C4A2EA935 /* RiQiCore */,
+				56954856A174694A3DD0BA21 /* RiQiDesign */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		6A4C4DB40893193F0840F132 /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				B085A7542875D4B5FB8D0F55 /* SnapshotHarness.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		741941D9A0A36ABD05A2C3C7 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				0CAEA5115F6E935F4B6AC381 /* Compose */,
+				96BB726B4F271EC34729D063 /* Focus */,
+				C63E7C30FD2E3CC67B25D405 /* Folio */,
+				CA2A72ABF3D0078F26406D25 /* Journal */,
+				9A8418A1BAA2A25C97B414DD /* Poster */,
+				57A2DD5B31F75092BBCB103B /* Settings */,
+				E03C8BF4C598FF7994B8312C /* Today */,
+				FD5BE01300E1EE4BAB8B813A /* Wall */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		781CFBFC32E30369DCEF2987 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				D921FE89EB39EA6B6D57D148 /* NotoSerifSC.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		90B538687AC7974A93B4449A = {
+			isa = PBXGroup;
+			children = (
+				616D72DE2F186EF11D1C448E /* Packages */,
+				1E7408A0E4DE3AC56D4250CC /* RiQi */,
+				102CD8A88791247971A3DF52 /* RiQiWidgets */,
+				D95B4806E8255CDF32BC482B /* Frameworks */,
+				1CC80CF12116E7B056F9CADC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		96BB726B4F271EC34729D063 /* Focus */ = {
+			isa = PBXGroup;
+			children = (
+				2634ADB45EEC866CAAF3F8C2 /* FocusView.swift */,
+			);
+			path = Focus;
+			sourceTree = "<group>";
+		};
+		98754F3AED9207AC7305D14E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				E8CEFEDC07EE4030A477EA05 /* Assets.xcassets */,
+				781CFBFC32E30369DCEF2987 /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		9A8418A1BAA2A25C97B414DD /* Poster */ = {
+			isa = PBXGroup;
+			children = (
+				556727C91F04AE8AB4216CA3 /* PosterSheet.swift */,
+			);
+			path = Poster;
+			sourceTree = "<group>";
+		};
+		A629AFA3AF5264FFF6E1ACD1 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9C4E50A5FAFCAAB507EBF558 /* RiQiApp.swift */,
+				424914E8DBA39990A98272B9 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C63E7C30FD2E3CC67B25D405 /* Folio */ = {
+			isa = PBXGroup;
+			children = (
+				B2BA1ACBC0156D2CB020D86C /* HabitFolioView.swift */,
+			);
+			path = Folio;
+			sourceTree = "<group>";
+		};
+		CA2A72ABF3D0078F26406D25 /* Journal */ = {
+			isa = PBXGroup;
+			children = (
+				A5F7946889E3D16C8D9ECF0B /* JournalSheet.swift */,
+			);
+			path = Journal;
+			sourceTree = "<group>";
+		};
+		D95B4806E8255CDF32BC482B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D89C7381DBF76D36A8900053 /* SwiftUI.framework */,
+				460E44BAD5A273F11D37A5DD /* WidgetKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E03C8BF4C598FF7994B8312C /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				CD3B50F597FF6262F63B43F9 /* ReorderHabitsSheet.swift */,
+				FDD77B819B25FADC945F7B11 /* StratumBand.swift */,
+				B7B59274269EC713418B0605 /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		EAAACFBD8BD81CA8E9E6A635 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				DE3F2C6A20B4005892B6CC52 /* HabitSnapshot.swift */,
+				6BCB5D430C059FB65D147EF2 /* HabitStore.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		FD5BE01300E1EE4BAB8B813A /* Wall */ = {
+			isa = PBXGroup;
+			children = (
+				9CFFC409E55DAC575CDB2012 /* WallView.swift */,
+			);
+			path = Wall;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		680CAE908822FDE4A80664F3 /* RiQi */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD4968DBA0F9370787AA31C4 /* Build configuration list for PBXNativeTarget "RiQi" */;
+			buildPhases = (
+				F7BDD63694F52D8301B1B55F /* Sources */,
+				CFC5D9D52B5536B95C43DD61 /* Resources */,
+				1D8B9F3E6218B1F4AD32751F /* Frameworks */,
+				051E11A6BE11A1B6A9967D12 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				73578C5CE54985F6FE0074D7 /* PBXTargetDependency */,
+			);
+			name = RiQi;
+			packageProductDependencies = (
+				C8DF03DA532FEB6C8208D4D0 /* RiQiDesign */,
+				F0A04E46F5F19EAD0F80D2BD /* RiQiCore */,
+			);
+			productName = RiQi;
+			productReference = D8EE6CBDF73D5363266E56F2 /* RiQi.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D7CF804CF91B9D8EA3EC9C6B /* RiQiWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9365A4915C2344B1C4DAC6D9 /* Build configuration list for PBXNativeTarget "RiQiWidgets" */;
+			buildPhases = (
+				C28416E167D85E9E076EC8F5 /* Sources */,
+				B488FF07F998EC5AE35DBCB1 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RiQiWidgets;
+			packageProductDependencies = (
+				4F1DD434ECF12580C3D04342 /* RiQiDesign */,
+				FE86095615C0810E7297E9F0 /* RiQiCore */,
+			);
+			productName = RiQiWidgets;
+			productReference = D008C1C62A4D7489B2F4A8BE /* RiQiWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		385EB30BC6F9CAED240731A8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					680CAE908822FDE4A80664F3 = {
+						ProvisioningStyle = Automatic;
+					};
+					D7CF804CF91B9D8EA3EC9C6B = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = A675B8D15227B9C565351D97 /* Build configuration list for PBXProject "RiQi" */;
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 90B538687AC7974A93B4449A;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				77E707155B9E2456C7F72719 /* XCLocalSwiftPackageReference "Packages/RiQiCore" */,
+				BA7F2299B6FDE97C77329720 /* XCLocalSwiftPackageReference "Packages/RiQiDesign" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1CC80CF12116E7B056F9CADC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				680CAE908822FDE4A80664F3 /* RiQi */,
+				D7CF804CF91B9D8EA3EC9C6B /* RiQiWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CFC5D9D52B5536B95C43DD61 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B2963166686B093BCD1B80F /* Assets.xcassets in Resources */,
+				5B28577A229AAA8F2ECAF682 /* NotoSerifSC.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C28416E167D85E9E076EC8F5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				930504B3656AC002130A11F1 /* RiQiWidgets.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F7BDD63694F52D8301B1B55F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D1D1A9376EE5DA03E241F64 /* AmbientSoundEngine.swift in Sources */,
+				E8A15F8F51BAD652F012E8E2 /* BiometricLockView.swift in Sources */,
+				01BC6409C89A317D87EEC5EC /* ComposeSheet.swift in Sources */,
+				F7D303D45A0EC912D4F83A88 /* Fmt.swift in Sources */,
+				8AB37AC10C74FE007DCB1BF5 /* FocusView.swift in Sources */,
+				5AB6EA1B728F5570265FCFF4 /* GlassControls.swift in Sources */,
+				D2364C2B70DB7FC65073C8C8 /* HabitFolioView.swift in Sources */,
+				A4D4C7C9A8A0ADF065BBD2D1 /* HabitSnapshot.swift in Sources */,
+				C5B480A35D619C9940671D48 /* HabitStore.swift in Sources */,
+				D1C51773A5DC677B93D8CCAA /* HealthSyncManager.swift in Sources */,
+				DF47A455EF272DF40AA1280F /* JournalSheet.swift in Sources */,
+				C81F16493F8F48221CE4611F /* LiveActivityController.swift in Sources */,
+				9840F81137735BB04B3502DF /* LocationAutomationManager.swift in Sources */,
+				76D3FD93DEF0B941DCE045F8 /* NotificationManager.swift in Sources */,
+				FC43A0982706D2EFF2552D0E /* PoetryService.swift in Sources */,
+				2C0679F07B8DF0AD286C93C7 /* PosterSheet.swift in Sources */,
+				D4105F00097BB0028B1AC4FF /* ReorderHabitsSheet.swift in Sources */,
+				30F0BA2C3F0C009852E834C5 /* RiQiApp.swift in Sources */,
+				EBD08FB8BE195F16DCE264BE /* RiQiIntents.swift in Sources */,
+				E9CFB9AEC6AE515008D8474A /* RootView.swift in Sources */,
+				E2C5229F7603E6C712EF5A00 /* Scroller.swift in Sources */,
+				7543FE67C07907E1D2C2D329 /* SettingsSheet.swift in Sources */,
+				146A55BA520C601A49E0CDA7 /* SnapshotHarness.swift in Sources */,
+				7C8166A540E770256B506655 /* StratumBand.swift in Sources */,
+				CDD9B9707E30E4E3EF45B73B /* SymbolCatalog.swift in Sources */,
+				E0DBBC7C0539A74D23BF6E23 /* TodayView.swift in Sources */,
+				5F280BF348EFFF5585C8F729 /* WallView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		73578C5CE54985F6FE0074D7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D7CF804CF91B9D8EA3EC9C6B /* RiQiWidgets */;
+			targetProxy = 01FFE725C7A8A0AB08A33735 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02014EC99F1143A5BE1C37DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = RiQi/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.riqi.tessera;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1C481E7366A89689D6735D46 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = RiQiWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.riqi.tessera.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5F4DF9B85AC6A06191CB5FB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		66261AC3429782D3F596D480 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_FILE = RiQiWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.riqi.tessera.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AC3F6728B68ABB893756B9BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = RiQi/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.riqi.tessera;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BF09A302A386D761485C1F7B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9365A4915C2344B1C4DAC6D9 /* Build configuration list for PBXNativeTarget "RiQiWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66261AC3429782D3F596D480 /* Debug */,
+				1C481E7366A89689D6735D46 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A675B8D15227B9C565351D97 /* Build configuration list for PBXProject "RiQi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BF09A302A386D761485C1F7B /* Debug */,
+				5F4DF9B85AC6A06191CB5FB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AD4968DBA0F9370787AA31C4 /* Build configuration list for PBXNativeTarget "RiQi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				02014EC99F1143A5BE1C37DA /* Debug */,
+				AC3F6728B68ABB893756B9BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		77E707155B9E2456C7F72719 /* XCLocalSwiftPackageReference "Packages/RiQiCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/RiQiCore;
+		};
+		BA7F2299B6FDE97C77329720 /* XCLocalSwiftPackageReference "Packages/RiQiDesign" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/RiQiDesign;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4F1DD434ECF12580C3D04342 /* RiQiDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RiQiDesign;
+		};
+		C8DF03DA532FEB6C8208D4D0 /* RiQiDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RiQiDesign;
+		};
+		F0A04E46F5F19EAD0F80D2BD /* RiQiCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RiQiCore;
+		};
+		FE86095615C0810E7297E9F0 /* RiQiCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = RiQiCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 385EB30BC6F9CAED240731A8 /* Project object */;
+}
